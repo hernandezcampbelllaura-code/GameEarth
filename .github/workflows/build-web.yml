@@ -92,6 +92,9 @@ jobs:
             echo "No se encontró Roboto en el SDK; se usa la descarga normal"
           fi
 
+      - name: SEO
+        run: python3 seo.py
+
       - run: flutter pub get
 
       - name: Build web
